@@ -1,0 +1,5 @@
+flak.bin
+flak.sym
+tables.inc
+*.zip
+__pycache__/
